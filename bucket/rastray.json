@@ -1,12 +1,12 @@
 {
-    "version": "0.16.0",
+    "version": "0.17.0",
     "description": "Blazing-fast static analysis CLI for security, dependency, and performance audits.",
     "homepage": "https://github.com/balangyaoejuspher/rastray",
     "license": "MIT OR Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/balangyaoejuspher/rastray/releases/download/v0.16.0/rastray-v0.16.0-x86_64-pc-windows-msvc.zip",
-            "hash": "11b4bbc62cd34fd89a1da1ebbc11a394326d31de4a3405fef8a1cba9b131339e",
+            "url": "https://github.com/balangyaoejuspher/rastray/releases/download/v0.17.0/rastray-v0.17.0-x86_64-pc-windows-msvc.zip",
+            "hash": "d73e22723750251f3c952b61f136adebfe7f1e79d5c972f9562739a41542e61d",
             "bin": "rastray.exe"
         }
     },
